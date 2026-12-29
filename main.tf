@@ -25,6 +25,6 @@ resource "aws_vpc" "example" {
 
   tags = {
     Name = "wk11-bam8-THJ"
-    Push = "1"
+    Push = "2"
   }
 }
