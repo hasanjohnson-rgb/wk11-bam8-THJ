@@ -9,24 +9,22 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
-    key          = "actions/state"
-    region       = "us-east-2"
+    key          = "wk11/bam8/terraform.tfstate"
+    region       = "eu-west-1"
     use_lockfile = true
     encrypt      = true
   }
 }
 
-# Configure the AWS Provider
 provider "aws" {
   region = "us-east-1"
 }
 
-# Create a VPC
 resource "aws_vpc" "example" {
   cidr_block = "10.0.0.0/16"
 
   tags = {
-    "Name" = "tf-actions-vpc"
+    Name = "wk11-bam8-THJ"
+    Push = "1"
   }
 }
